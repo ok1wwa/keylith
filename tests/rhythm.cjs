@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict');
+const {normalize}=require('../src/music.js');
+const {rhythmJudge,difficultBars}=require('../src/rhythm.js');
+const song=normalize({tempos:[{t:0,b:120},{t:4,b:60}],notes:[
+ [0,48,0],[0,60,1],[0,64,1],[1,62,1],[2,65,1],[3,67,1],[4,72,1],[4,72,0],[5,72,1]
+].map(([t,p,h])=>({t,p,h,d:1}))});
+const config={from:0,to:song.duration,hands:[false,true],backing:true,rate:.5,shift:2,tolerance:.1};
+const j=rhythmJudge(song,config);
+assert.equal(j.count,7);
+assert.equal(j.backing.length,2);
+j.hit(62,-.4);
+j.hit(66,-.16);j.hit(62,.01);j.hit(62,.05);
+j.hit(64,1.12);j.hit(67,2.1);
+j.advance(3.4);j.hit(74,4);j.hit(74,6);
+j.advance(j.duration);
+assert.deepEqual(j.totals,{on:4,early:1,late:1,missed:1,extra:1});
+assert.deepEqual(difficultBars(j.faults),[[1,4]]);
+const bar=rhythmJudge(song,{...config,from:2,hands:[true,true]});
+assert.equal(bar.count,2);
+assert.equal(bar.backing.length,0);
+bar.hit(74,0);bar.advance(bar.duration);
+assert.deepEqual(difficultBars(bar.faults),[[2,1]]);
+const phrase=rhythmJudge(song,{...config,to:2,backing:false});
+assert.equal(phrase.count,5);
+assert.equal(phrase.backing.length,0);
+phrase.advance(phrase.duration);
+assert.equal(phrase.totals.missed,5);
+const repeated=normalize({notes:[0,.2].map(t=>({t,p:60,d:.05,h:1}))});
+const fast=rhythmJudge(repeated,{...config,to:repeated.duration,rate:1,tolerance:.06});
+fast.hit(62,.09);fast.advance(fast.duration);
+assert.equal(fast.totals.on,1);assert.equal(fast.totals.missed,1);
+console.log('Rhythm, chords, tempo changes, repeated notes, accompaniment and measure review OK');

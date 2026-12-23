@@ -1,0 +1,10 @@
+System.Exception: el('volume').value=0;el('volume').oninput();el('listen').click();el('lesson1').click();el('chordSize').value='4';el('chordSize').onchange();el('voicing').value='1';el('voicing').onchange();document.querySelectorAll('[data-degree]')[4].click() => "TypeError: Cannot read properties of undefined (reading 'target')"
+   w Studio.<>c__DisplayClass25_0.<<SmokeTest>g__Run|1>d.MoveNext()
+--- Koniec śladu stosu z poprzedniej lokalizacji, w której wystąpił wyjątek ---
+   w System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   w System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   w Studio.<SmokeTest>d__25.MoveNext()
+--- Koniec śladu stosu z poprzedniej lokalizacji, w której wystąpił wyjątek ---
+   w System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   w System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   w Studio.<>c__DisplayClass31_0.<<OnShown>b__3>d.MoveNext()

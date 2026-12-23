@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const K=require('../src/music.js');
+const A=require('../src/audio.js');
+const data=K.midi(Uint8Array.from(fs.readFileSync('Examples/Midnight_Drive.mid')).buffer);
+const song=K.selectParts(data,new Set(data.parts.map(p=>p.id)));
+assert.deepEqual([...new Set(song.notes.map(n=>n.h))].sort(),[0,1]);
+const copy=K.midi(K.toMidi(song,song.notes,2,.75).buffer);
+assert.equal(copy.notes.length,song.notes.length);
+assert.equal(Math.min(...copy.notes.map(n=>n.p)),song.lo+2);
+assert.ok(Math.abs(copy.tempos[0].b-song.tempos[0].b*.75)<.01);
+const clip=K.normalize({notes:song.notes.slice(0,6)});
+const wav=A.wav(clip,clip.notes,0,1);
+assert.equal(Buffer.from(wav,0,4).toString(),'RIFF');
+assert.ok(new Int16Array(wav,44).some(x=>Math.abs(x)>2000));
+assert.throws(()=>K.midi(new ArrayBuffer(16)));
+console.log('Audio and MIDI export OK');

@@ -1,0 +1,223 @@
+Language|Język|Sprache|Язык|语言|語言|Lingua|Idioma|Idioma
+Settings|Ustawienia|Einstellungen|Настройки|设置|設定|Impostazioni|Configuración|Definições
+Apply|Zastosuj|Übernehmen|Применить|应用|套用|Applica|Aplicar|Aplicar
+Close|Zamknij|Schließen|Закрыть|关闭|關閉|Chiudi|Cerrar|Fechar
+Cancel|Anuluj|Abbrechen|Отмена|取消|取消|Annulla|Cancelar|Cancelar
+Export|Eksportuj|Exportieren|Экспорт|导出|匯出|Esporta|Exportar|Exportar
+Help and shortcuts|Pomoc i skróty|Hilfe und Tastenkürzel|Справка и сочетания клавиш|帮助与快捷键|說明與快速鍵|Guida e scorciatoie|Ayuda y atajos|Ajuda e atalhos
+Library|Biblioteka|Bibliothek|Библиотека|曲库|曲庫|Libreria|Biblioteca|Biblioteca
+Toggle library|Pokaż lub ukryj bibliotekę|Bibliothek ein-/ausblenden|Показать или скрыть библиотеку|显示或隐藏曲库|顯示或隱藏曲庫|Mostra o nascondi la libreria|Mostrar u ocultar la biblioteca|Mostrar ou ocultar a biblioteca
+Collapse library|Zwiń bibliotekę|Bibliothek einklappen|Свернуть библиотеку|收起曲库|收合曲庫|Comprimi libreria|Contraer biblioteca|Recolher biblioteca
+Favorites only|Tylko ulubione|Nur Favoriten|Только избранное|仅显示收藏|只顯示收藏|Solo preferiti|Solo favoritos|Só favoritos
+Favorite|Ulubione|Favorit|В избранное|收藏|收藏|Preferito|Favorito|Favorito
+Search songs|Szukaj utworu|Stücke suchen|Поиск композиций|搜索曲目|搜尋曲目|Cerca brani|Buscar canciones|Procurar músicas
+MIDI input|Wejście MIDI|MIDI-Eingang|Вход MIDI|MIDI 输入|MIDI 輸入|Ingresso MIDI|Entrada MIDI|Entrada MIDI
+Original|Oryginał|Original|Оригинал|原音|原音|Originale|Original|Original
+Piano|Fortepian|Klavier|Фортепиано|钢琴|鋼琴|Pianoforte|Piano|Piano
+Left hand|Lewa ręka|Linke Hand|Левая рука|左手|左手|Mano sinistra|Mano izquierda|Mão esquerda
+Right hand|Prawa ręka|Rechte Hand|Правая рука|右手|右手|Mano destra|Mano derecha|Mão direita
+Note names|Nazwy nut|Notennamen|Названия нот|音名|音名|Nomi delle note|Nombres de notas|Nomes das notas
+Keyboard range|Zakres klawiatury|Tastaturumfang|Диапазон клавиатуры|键盘音域|鍵盤音域|Estensione tastiera|Rango del teclado|Extensão do teclado
+Auto|Auto|Automatisch|Авто|自动|自動|Automatico|Automático|Automático
+keys|klawiszy|Tasten|клавиш|键|鍵|tasti|teclas|teclas
+Focus mode|Tryb skupienia|Fokusmodus|Режим концентрации|专注模式|專注模式|Modalità concentrazione|Modo de concentración|Modo de concentração
+Song visualization|Wizualizacja utworu|Anzeige des Stücks|Визуализация композиции|乐曲可视化|樂曲視覺化|Visualizzazione brano|Visualización de la canción|Visualização da música
+Playback position|Pozycja odtwarzania|Wiedergabeposition|Позиция воспроизведения|播放位置|播放位置|Posizione di riproduzione|Posición de reproducción|Posição de reprodução
+Practice|Ćwiczenia|Üben|Практика|练习|練習|Esercitati|Practicar|Praticar
+Wait for the correct notes|Czekaj na właściwe nuty|Auf die richtigen Noten warten|Ждать правильных нот|等待弹对音符|等待彈對音符|Attendi le note giuste|Esperar las notas correctas|Aguardar as notas certas
+Metronome|Metronom|Metronom|Метроном|节拍器|節拍器|Metronomo|Metrónomo|Metrónomo
+Go to start|Początek|Zum Anfang|В начало|回到开头|回到開頭|Vai all’inizio|Ir al inicio|Ir para o início
+Previous measure|Poprzedni takt|Vorheriger Takt|Предыдущий такт|上一小节|上一小節|Battuta precedente|Compás anterior|Compasso anterior
+Next measure|Następny takt|Nächster Takt|Следующий такт|下一小节|下一小節|Battuta successiva|Compás siguiente|Compasso seguinte
+Play or pause|Odtwórz lub wstrzymaj|Wiedergabe oder Pause|Воспроизведение или пауза|播放或暂停|播放或暫停|Riproduci o metti in pausa|Reproducir o pausar|Reproduzir ou pausar
+Space|Spacja|Leertaste|Пробел|空格键|空白鍵|Spazio|Espacio|Espaço
+Next song|Następny utwór|Nächstes Stück|Следующая композиция|下一首|下一首|Brano successivo|Siguiente canción|Música seguinte
+A–B loop|Pętla A–B|A–B-Schleife|Цикл A–B|A–B 循环|A–B 循環|Ciclo A–B|Bucle A–B|Repetição A–B
+Playback speed|Prędkość odtwarzania|Wiedergabegeschwindigkeit|Скорость воспроизведения|播放速度|播放速度|Velocità di riproduzione|Velocidad de reproducción|Velocidade de reprodução
+Speed|Prędkość|Geschwindigkeit|Скорость|速度|速度|Velocità|Velocidad|Velocidade
+Mute|Wycisz|Stummschalten|Выключить звук|静音|靜音|Disattiva audio|Silenciar|Silenciar
+Volume|Głośność|Lautstärke|Громкость|音量|音量|Volume|Volumen|Volume
+Transpose in semitones|Transpozycja w półtonach|Transposition in Halbtönen|Транспозиция в полутонах|移调（半音）|移調（半音）|Trasposizione in semitoni|Transposición en semitonos|Transposição em semitons
+Computer keyboard A key|Dźwięk klawisza A|Taste A der PC-Tastatur|Клавиша A на клавиатуре|电脑键盘 A 键|電腦鍵盤 A 鍵|Tasto A del computer|Tecla A del ordenador|Tecla A do computador
+Details|Szczegóły|Details|Сведения|详情|詳細資料|Dettagli|Detalles|Detalhes
+notes|nuty|Noten|ноты|音符|音符|note|notas|notas
+measures|takty|Takte|такты|小节|小節|battute|compases|compassos
+tempo events|oznaczenia tempa|Tempoangaben|указания темпа|速度标记|速度標記|indicazioni di tempo|indicaciones de tempo|indicações de andamento
+Original range|Zakres przed transpozycją|Originaltonumfang|Исходный диапазон|原始音域|原始音域|Estensione originale|Tesitura original|Extensão original
+Remove song from library…|Usuń utwór z biblioteki…|Stück aus Bibliothek entfernen…|Удалить композицию из библиотеки…|从曲库移除曲目…|從曲庫移除曲目…|Rimuovi brano dalla libreria…|Quitar canción de la biblioteca…|Remover música da biblioteca…
+Remove from library|Usuń z biblioteki|Aus Bibliothek entfernen|Удалить из библиотеки|从曲库移除|從曲庫移除|Rimuovi dalla libreria|Quitar de la biblioteca|Remover da biblioteca
+Remove song?|Usunąć utwór?|Stück entfernen?|Удалить композицию?|移除曲目？|移除曲目？|Rimuovere il brano?|¿Quitar la canción?|Remover a música?
+The original file stays on disk.|Oryginalny plik pozostanie na dysku.|Die Originaldatei bleibt auf der Festplatte.|Исходный файл останется на диске.|原文件将保留在磁盘上。|原始檔案會保留在磁碟上。|Il file originale rimane sul disco.|El archivo original seguirá en el disco.|O ficheiro original permanece no disco.
+No favorites yet. Select the star next to a song to add it.|Kliknij gwiazdkę przy utworze, aby dodać go do ulubionych.|Mit dem Stern neben einem Stück fügst du es zu den Favoriten hinzu.|Нажмите звёздочку рядом с композицией, чтобы добавить её в избранное.|点击曲目旁的星号即可收藏。|按一下曲目旁的星號即可加入收藏。|Usa la stella accanto al brano per aggiungerlo ai preferiti.|Pulsa la estrella junto a una canción para añadirla a favoritos.|Clique na estrela junto à música para a adicionar aos favoritos.
+No matching songs.|Brak pasujących utworów.|Keine passenden Stücke.|Ничего не найдено.|没有匹配的曲目。|找不到相符的曲目。|Nessun brano trovato.|No hay canciones coincidentes.|Não foram encontradas músicas.
+From|Od|Von|С|从|從|Da|Desde|De
+To|Do|Bis|По|到|到|A|Hasta|Até
+Set loop|Ustaw pętlę|Schleife festlegen|Задать цикл|设置循环|設定循環|Imposta ciclo|Definir bucle|Definir repetição
+Disable loop|Wyłącz pętlę|Schleife ausschalten|Отключить цикл|关闭循环|關閉循環|Disattiva ciclo|Desactivar bucle|Desativar repetição
+Check the measure range.|Sprawdź zakres taktów.|Taktbereich prüfen.|Проверьте диапазон тактов.|请检查小节范围。|請檢查小節範圍。|Verifica le battute.|Comprueba el intervalo de compases.|Verifique o intervalo de compassos.
+Select the first and last measures.|Wybierz pierwszy i ostatni takt.|Ersten und letzten Takt wählen.|Выберите первый и последний такты.|选择起始和结束小节。|選擇起始和結束小節。|Scegli la prima e l’ultima battuta.|Elige el primer y el último compás.|Escolha o primeiro e o último compasso.
+Bass|Bas|Bass|Бас|贝斯|貝斯|Basso|Bajo|Baixo
+Drums|Perkusja|Schlagzeug|Ударные|鼓组|鼓組|Batteria|Batería|Bateria
+Preview|Odsłuch|Anhören|Прослушать|试听|試聽|Anteprima|Escuchar|Ouvir
+Stop preview|Stop|Stopp|Стоп|停止试听|停止試聽|Ferma|Detener|Parar
+Add to library|Dodaj do biblioteki|Zur Bibliothek hinzufügen|Добавить в библиотеку|添加到曲库|加入曲庫|Aggiungi alla libreria|Añadir a la biblioteca|Adicionar à biblioteca
+Channel|Kanał|Kanal|Канал|声道|聲道|Canale|Canal|Canal
+Select at least one track.|Wybierz co najmniej jedną partię.|Mindestens eine Spur auswählen.|Выберите хотя бы одну дорожку.|请至少选择一条音轨。|請至少選取一條音軌。|Seleziona almeno una traccia.|Selecciona al menos una pista.|Selecione pelo menos uma faixa.
+Export song|Eksport utworu|Stück exportieren|Экспорт композиции|导出曲目|匯出曲目|Esporta brano|Exportar canción|Exportar música
+Active parts|Aktywne partie|Aktive Stimmen|Активные партии|启用的声部|啟用的聲部|Parti attive|Partes activas|Partes ativas
+Separate tracks for each hand|Osobne ścieżki dla każdej ręki|Getrennte Spuren für beide Hände|Отдельная дорожка для каждой руки|左右手分轨|左右手分軌|Una traccia per ogni mano|Una pista para cada mano|Faixas separadas para cada mão
+Some notes are out of range|Niektóre nuty są poza zakresem|Einige Noten liegen außerhalb des Bereichs|Некоторые ноты вне диапазона|部分音符超出音域|部分音符超出音域|Alcune note sono fuori estensione|Hay notas fuera de rango|Há notas fora da extensão
+Import report|Raport z importu|Importbericht|Отчёт об импорте|导入报告|匯入報告|Rapporto di importazione|Informe de importación|Relatório de importação
+Songs added|Dodane utwory|Hinzugefügte Stücke|Добавлено композиций|已添加曲目|已加入曲目|Brani aggiunti|Canciones añadidas|Músicas adicionadas
+Disconnect MIDI|Odłącz MIDI|MIDI trennen|Отключить MIDI|断开 MIDI|中斷 MIDI 連線|Disconnetti MIDI|Desconectar MIDI|Desligar MIDI
+Select a keyboard to play or practice.|Wybierz klawiaturę do gry lub ćwiczeń.|Keyboard zum Spielen oder Üben auswählen.|Выберите клавиатуру для игры или занятий.|选择用于演奏或练习的键盘。|選擇演奏或練習用的鍵盤。|Scegli una tastiera per suonare o esercitarti.|Elige un teclado para tocar o practicar.|Escolha um teclado para tocar ou praticar.
+No inputs found. Connect a USB MIDI instrument and reopen this window.|Nie znaleziono wejść. Podłącz instrument MIDI przez USB i otwórz okno ponownie.|Kein Eingang gefunden. USB-MIDI-Gerät anschließen und Fenster erneut öffnen.|Нет входов. Подключите MIDI-инструмент по USB и откройте окно снова.|未找到输入设备。请连接 USB MIDI 乐器后重新打开此窗口。|找不到輸入裝置。請連接 USB MIDI 樂器後重新開啟此視窗。|Nessun ingresso. Collega uno strumento MIDI USB e riapri la finestra.|Sin entradas. Conecta un instrumento MIDI USB y vuelve a abrir esta ventana.|Sem entradas. Ligue um instrumento MIDI USB e volte a abrir a janela.
+Title|Tytuł|Titel|Название|标题|標題|Titolo|Título|Título
+Play|Zagraj|Spielen|Сыграйте|请弹奏|請彈奏|Suona|Toca|Toque
+Try again|Spróbuj ponownie|Erneut versuchen|Попробуйте ещё раз|再试一次|再試一次|Riprova|Inténtalo de nuevo|Tente novamente
+Practice complete|Ćwiczenie ukończone|Übung beendet|Упражнение завершено|练习完成|練習完成|Esercizio completato|Práctica terminada|Exercício concluído
+Keep at least one part enabled.|Pozostaw włączoną przynajmniej jedną partię.|Mindestens eine Stimme muss aktiv bleiben.|Оставьте хотя бы одну партию включённой.|请至少保留一个声部。|請至少保留一個聲部。|Lascia attiva almeno una parte.|Mantén activa al menos una parte.|Mantenha pelo menos uma parte ativa.
+Computer keyboard|Klawiatura komputera|Computertastatur|Клавиатура компьютера|电脑键盘|電腦鍵盤|Tastiera del computer|Teclado del ordenador|Teclado do computador
+Select Practice and play the highlighted notes. You can play chord notes one at a time.|Włącz ćwiczenia i zagraj podświetlone nuty. Dźwięki akordu możesz zagrać pojedynczo.|Wähle „Üben“ und spiele die markierten Noten. Akkordtöne kannst du einzeln spielen.|Включите режим практики и сыграйте выделенные ноты. Звуки аккорда можно играть по одному.|选择练习并弹奏高亮音符。和弦可逐音弹奏。|選擇練習並彈奏反白音符。和弦可逐音彈奏。|Seleziona Esercitati e suona le note evidenziate. Puoi suonare le note dell’accordo una alla volta.|Elige Practicar y toca las notas resaltadas. Puedes tocar las notas del acorde una por una.|Selecione Praticar e toque as notas destacadas. Pode tocar as notas do acorde uma a uma.
+Audio could not start.|Nie udało się uruchomić dźwięku.|Audio konnte nicht gestartet werden.|Не удалось включить звук.|无法启动音频。|無法啟動音訊。|Impossibile avviare l’audio.|No se pudo iniciar el audio.|Não foi possível iniciar o áudio.
+No playable notes.|Brak nut do odtworzenia.|Keine spielbaren Noten.|Нет нот для воспроизведения.|没有可播放的音符。|沒有可播放的音符。|Nessuna nota riproducibile.|No hay notas reproducibles.|Não há notas para reproduzir.
+Language could not be saved.|Nie udało się zapisać języka.|Sprache konnte nicht gespeichert werden.|Не удалось сохранить язык.|无法保存语言设置。|無法儲存語言設定。|Impossibile salvare la lingua.|No se pudo guardar el idioma.|Não foi possível guardar o idioma.
+Some library items could not be loaded.|Nie udało się wczytać części biblioteki.|Einige Einträge konnten nicht geladen werden.|Не удалось загрузить часть библиотеки.|无法加载部分曲目。|無法載入部分曲目。|Impossibile caricare alcuni brani.|No se pudieron cargar algunas canciones.|Não foi possível carregar algumas músicas.
+Audio is muted. Turn up the volume to hear the metronome.|Dźwięk jest wyciszony. Zwiększ głośność, aby usłyszeć metronom.|Ton aus. Erhöhe die Lautstärke für das Metronom.|Звук выключен. Увеличьте громкость, чтобы услышать метроном.|声音已静音。请调高音量以听到节拍器。|已靜音。請調高音量以聽到節拍器。|Audio disattivato. Alza il volume per sentire il metronomo.|El sonido está silenciado. Sube el volumen para oír el metrónomo.|O som está desligado. Aumente o volume para ouvir o metrónomo.
+MIDI access denied. Check your permissions.|Odmowa dostępu do MIDI. Sprawdź uprawnienia.|MIDI-Zugriff verweigert. Berechtigungen prüfen.|Нет доступа к MIDI. Проверьте разрешения.|无法访问 MIDI，请检查权限。|無法存取 MIDI，請檢查權限。|Accesso MIDI negato. Verifica le autorizzazioni.|Acceso MIDI denegado. Revisa los permisos.|Acesso MIDI negado. Verifique as permissões.
+Web MIDI unavailable. Check MIDI permissions or try Edge or Chrome.|Web MIDI jest niedostępne. Sprawdź uprawnienia lub użyj Edge albo Chrome.|Web MIDI nicht verfügbar. Berechtigungen prüfen oder Edge bzw. Chrome verwenden.|Web MIDI недоступен. Проверьте разрешения или используйте Edge или Chrome.|Web MIDI 不可用。请检查权限或尝试 Edge 或 Chrome。|Web MIDI 無法使用。請檢查權限或嘗試 Edge 或 Chrome。|Web MIDI non disponibile. Controlla i permessi o prova Edge o Chrome.|Web MIDI no disponible. Revisa los permisos o prueba Edge o Chrome.|Web MIDI indisponível. Verifique as permissões ou use o Edge ou o Chrome.
+Invalid tempo.|Nieprawidłowe tempo.|Ungültiges Tempo.|Неверный темп.|速度无效。|速度無效。|Tempo non valido.|Tempo no válido.|Andamento inválido.
+Invalid note pitch or timing.|Nieprawidłowa wysokość lub czas nuty.|Ungültige Tonhöhe oder Zeitangabe.|Неверная высота или время ноты.|音高或时间无效。|音高或時間無效。|Altezza o tempo della nota non validi.|Altura o tiempo de nota no válidos.|Altura ou tempo da nota inválidos.
+File too large|Plik jest za duży|Datei zu groß|Файл слишком большой|文件过大|檔案太大|File troppo grande|Archivo demasiado grande|Ficheiro demasiado grande
+WAV export supports up to 10 minutes and 18,000 notes.|Eksport WAV obsługuje do 10 minut i 18 000 nut.|WAV-Export bis 10 Minuten und 18.000 Noten.|Экспорт WAV ограничен 10 минутами и 18 000 нот.|导出 WAV 最多支持 10 分钟和 18,000 个音符。|匯出 WAV 最多支援 10 分鐘和 18,000 個音符。|Esportazione WAV fino a 10 minuti e 18.000 note.|La exportación WAV admite hasta 10 minutos y 18 000 notas.|A exportação WAV suporta até 10 minutos e 18 000 notas.
+Import|Import|Import|Импорт|导入|匯入|Importazione|Importación|Importação
+Measure|Takt|Takt|Такт|小节|小節|Battuta|Compás|Compasso
+Maximum 60,000 notes.|Limit wynosi 60 000 nut.|Maximal 60.000 Noten.|Не более 60 000 нот.|最多支持 60,000 个音符。|最多支援 60,000 個音符。|Massimo 60.000 note.|Máximo de 60 000 notas.|Máximo de 60 000 notas.
+Too many tempo changes.|Za dużo zmian tempa.|Zu viele Tempowechsel.|Слишком много изменений темпа.|速度变化次数过多。|速度變化次數過多。|Troppi cambi di tempo.|Demasiados cambios de tempo.|Demasiadas mudanças de andamento.
+Song exceeds the duration limit.|Utwór przekracza limit długości.|Das Stück überschreitet die zulässige Länge.|Превышена допустимая длительность композиции.|乐曲超出时长限制。|樂曲超過長度限制。|Il brano supera la durata consentita.|La canción supera la duración permitida.|A música excede a duração permitida.
+Incomplete MIDI file.|Plik MIDI jest niekompletny.|Unvollständige MIDI-Datei.|Неполный файл MIDI.|MIDI 文件不完整。|MIDI 檔案不完整。|File MIDI incompleto.|Archivo MIDI incompleto.|Ficheiro MIDI incompleto.
+Invalid MIDI timing.|Nieprawidłowe dane czasowe MIDI.|Ungültige MIDI-Zeitangaben.|Неверные временные данные MIDI.|MIDI 时间数据无效。|MIDI 時間資料無效。|Dati temporali MIDI non validi.|Datos de tiempo MIDI no válidos.|Dados temporais MIDI inválidos.
+Missing MIDI header.|Brak nagłówka MIDI.|MIDI-Header fehlt.|Отсутствует заголовок MIDI.|缺少 MIDI 文件头。|缺少 MIDI 檔頭。|Intestazione MIDI mancante.|Falta la cabecera MIDI.|Falta o cabeçalho MIDI.
+Only MIDI types 0 and 1 with PPQ timing are supported.|Obsługiwane są tylko pliki MIDI typu 0 i 1 z podziałem czasu PPQ.|Nur MIDI-Typ 0 und 1 mit PPQ-Zeitbasis werden unterstützt.|Поддерживаются только файлы MIDI типов 0 и 1 с временной шкалой PPQ.|仅支持采用 PPQ 计时的 0 型和 1 型 MIDI 文件。|僅支援採用 PPQ 計時的 0 型與 1 型 MIDI 檔案。|Sono supportati solo i file MIDI di tipo 0 e 1 con temporizzazione PPQ.|Solo se admiten archivos MIDI de tipo 0 y 1 con temporización PPQ.|Só são suportados ficheiros MIDI dos tipos 0 e 1 com temporização PPQ.
+Missing MIDI track.|Brak ścieżki MIDI.|MIDI-Spur fehlt.|Отсутствует дорожка MIDI.|缺少 MIDI 音轨。|缺少 MIDI 音軌。|Traccia MIDI mancante.|Falta una pista MIDI.|Falta uma faixa MIDI.
+Incomplete MIDI track.|Ścieżka MIDI jest niekompletna.|Unvollständige MIDI-Spur.|Неполная дорожка MIDI.|MIDI 音轨不完整。|MIDI 音軌不完整。|Traccia MIDI incompleta.|Pista MIDI incompleta.|Faixa MIDI incompleta.
+Invalid MIDI status.|Nieprawidłowy bajt statusu MIDI.|Ungültiges MIDI-Statusbyte.|Неверный байт состояния MIDI.|MIDI 状态字节无效。|MIDI 狀態位元組無效。|Byte di stato MIDI non valido.|Byte de estado MIDI no válido.|Byte de estado MIDI inválido.
+Invalid metadata.|Nieprawidłowe metadane.|Ungültige Metadaten.|Неверные метаданные.|元数据无效。|中繼資料無效。|Metadati non validi.|Metadatos no válidos.|Metadados inválidos.
+Unsupported MIDI event.|Nieobsługiwane zdarzenie MIDI.|Nicht unterstütztes MIDI-Ereignis.|Неподдерживаемое событие MIDI.|不支持此 MIDI 事件。|不支援此 MIDI 事件。|Evento MIDI non supportato.|Evento MIDI no compatible.|Evento MIDI não suportado.
+Too many MIDI events.|Za dużo zdarzeń MIDI.|Zu viele MIDI-Ereignisse.|Слишком много событий MIDI.|MIDI 事件过多。|MIDI 事件過多。|Troppi eventi MIDI.|Demasiados eventos MIDI.|Demasiados eventos MIDI.
+Open up to 12 scores at once.|Możesz otworzyć do 12 plików z nutami naraz.|Bis zu 12 Partituren gleichzeitig öffnen.|Можно открыть до 12 партитур одновременно.|一次最多可打开 12 份乐谱。|一次最多可開啟 12 份樂譜。|Puoi aprire fino a 12 spartiti alla volta.|Puedes abrir hasta 12 partituras a la vez.|Pode abrir até 12 partituras de cada vez.
+Choose a supported file type.|Wybierz obsługiwany typ pliku.|Unterstützten Dateityp auswählen.|Выберите поддерживаемый тип файла.|请选择支持的文件类型。|請選擇支援的檔案類型。|Scegli un tipo di file supportato.|Elige un tipo de archivo compatible.|Escolha um tipo de ficheiro suportado.
+Could not open file|Nie można otworzyć pliku|Datei konnte nicht geöffnet werden|Не удалось открыть файл|无法打开文件|無法開啟檔案|Impossibile aprire il file|No se pudo abrir el archivo|Não foi possível abrir o ficheiro
+Could not start Keylith. Check that Microsoft Edge WebView2 Runtime is installed.|Nie można uruchomić programu. Sprawdź, czy zainstalowano Microsoft Edge WebView2 Runtime.|Keylith konnte nicht gestartet werden. Prüfe, ob Microsoft Edge WebView2 Runtime installiert ist.|Не удалось запустить Keylith. Проверьте, установлен ли Microsoft Edge WebView2 Runtime.|无法启动 Keylith。请检查是否已安装 Microsoft Edge WebView2 Runtime。|無法啟動 Keylith。請確認是否已安裝 Microsoft Edge WebView2 Runtime。|Impossibile avviare Keylith. Verifica che Microsoft Edge WebView2 Runtime sia installato.|No se pudo iniciar Keylith. Comprueba que Microsoft Edge WebView2 Runtime esté instalado.|Não foi possível iniciar o Keylith. Verifique se o Microsoft Edge WebView2 Runtime está instalado.
+Access denied. Check file permissions.|Odmowa dostępu. Sprawdź uprawnienia do pliku.|Zugriff verweigert. Dateiberechtigungen prüfen.|Доступ запрещён. Проверьте права на файл.|访问被拒绝，请检查文件权限。|存取遭拒，請檢查檔案權限。|Accesso negato. Controlla i permessi del file.|Acceso denegado. Revisa los permisos del archivo.|Acesso negado. Verifique as permissões do ficheiro.
+File not found.|Nie znaleziono pliku.|Datei nicht gefunden.|Файл не найден.|找不到文件。|找不到檔案。|File non trovato.|Archivo no encontrado.|Ficheiro não encontrado.
+Local storage is full. New songs are available for this session only. Keep the original files.|Brak miejsca w pamięci lokalnej. Nowe utwory będą dostępne tylko w tej sesji. Zachowaj oryginały.|Lokaler Speicher voll. Neue Stücke sind nur in dieser Sitzung verfügbar. Bewahre die Originaldateien auf.|Локальное хранилище заполнено. Новые композиции доступны только в этом сеансе. Сохраните исходные файлы.|本地存储已满。新曲目仅在本次会话中可用。请保留原始文件。|本機儲存空間已滿。新曲目僅在本次工作階段可用。請保留原始檔案。|Spazio locale esaurito. I nuovi brani sono disponibili solo in questa sessione. Conserva gli originali.|Almacenamiento local lleno. Las canciones nuevas solo estarán disponibles en esta sesión. Conserva los originales.|Armazenamento local cheio. As músicas novas só estão disponíveis nesta sessão. Guarde os originais.
+Could not save this change. The song may return after restarting Keylith.|Nie udało się zapisać zmiany. Utwór może wrócić po restarcie programu.|Änderung nicht gespeichert. Das Stück kann nach einem Neustart wieder erscheinen.|Не удалось сохранить изменение. После перезапуска композиция может появиться снова.|无法保存更改。重启后曲目可能会重新出现。|無法儲存變更。重新啟動後曲目可能會再次出現。|Modifica non salvata. Il brano potrebbe riapparire al riavvio.|No se pudo guardar el cambio. La canción podría reaparecer al reiniciar.|Não foi possível guardar a alteração. A música pode reaparecer ao reiniciar.
+Export failed.|Eksport się nie powiódł.|Export fehlgeschlagen.|Ошибка экспорта.|导出失败。|匯出失敗。|Esportazione non riuscita.|Error de exportación.|Falha na exportação.
+Operation failed.|Nie udało się wykonać operacji.|Vorgang fehlgeschlagen.|Не удалось выполнить операцию.|操作失败。|操作失敗。|Operazione non riuscita.|Error en la operación.|A operação falhou.
+mono|mono|Mono|моно|单声道|單聲道|mono|mono|mono
+16-bit|16 bitów|16 Bit|16 бит|16 位|16 位元|16 bit|16 bits|16 bits
+Exercise · right hand|Ćwiczenie · prawa ręka|Übung · rechte Hand|Упражнение · правая рука|练习 · 右手|練習 · 右手|Esercizio · mano destra|Ejercicio · mano derecha|Exercício · mão direita
+J.S. Bach · excerpt|J.S. Bach · fragment|J.S. Bach · Auszug|И. С. Бах · фрагмент|J.S. 巴赫 · 选段|J.S. 巴赫 · 選段|J.S. Bach · estratto|J.S. Bach · fragmento|J.S. Bach · excerto
+Untitled|Bez tytułu|Ohne Titel|Без названия|无标题|無標題|Senza titolo|Sin título|Sem título
+Original song|Utwór własny|Eigenes Stück|Авторская композиция|原创乐曲|原創樂曲|Brano originale|Canción original|Música original
+C Major Scale|Gama C-dur|C-Dur-Tonleiter|Гамма до мажор|C 大调音阶|C 大調音階|Scala di do maggiore|Escala de do mayor|Escala de dó maior
+Ode to Joy|Oda do radości|Ode an die Freude|Ода к радости|欢乐颂|快樂頌|Inno alla gioia|Oda a la alegría|Ode à alegria
+Prelude in C Major|Preludium C-dur|Präludium in C-Dur|Прелюдия до мажор|C 大调前奏曲|C 大調前奏曲|Preludio in do maggiore|Preludio en do mayor|Prelúdio em dó maior
+Favorites|Ulubione|Favoriten|Избранное|收藏|收藏|Preferiti|Favoritos|Favoritos
+Midnight Drive|Nocna przejażdżka|Mitternachtsfahrt|Ночная поездка|午夜兜风|午夜兜風|Giro di mezzanotte|Paseo a medianoche|Passeio à meia-noite
+First Light|Pierwsze światło|Erstes Licht|Первые лучи|晨光|晨光|Prime luci|Primera luz|Primeira luz
+Riverside Waltz|Walc nad rzeką|Walzer am Fluss|Вальс у реки|河畔圆舞曲|河畔圓舞曲|Valzer sul fiume|Vals junto al río|Valsa à beira-rio
+Octave down / up|Oktawa w dół / w górę|Oktave tiefer / höher|На октаву ниже / выше|降低 / 升高八度|降低 / 升高八度|Ottava sotto / sopra|Bajar / subir una octava|Descer / subir uma oitava
+Black keys|Czarne klawisze|Schwarze Tasten|Чёрные клавиши|黑键|黑鍵|Tasti neri|Teclas negras|Teclas pretas
+Use the trash icon to remove a song. The original file stays on disk.|Kliknij kosz, aby usunąć utwór z biblioteki. Oryginalny plik pozostanie na dysku.|Mit dem Papierkorbsymbol entfernst du ein Stück. Die Originaldatei bleibt auf der Festplatte.|Чтобы удалить композицию, нажмите значок корзины. Исходный файл останется на диске.|点击垃圾桶图标移除曲目。原文件仍保留在磁盘上。|按一下垃圾桶圖示移除曲目。原始檔案仍會保留在磁碟上。|Usa il cestino per rimuovere un brano. Il file originale rimane sul disco.|Usa la papelera para quitar una canción. El archivo original seguirá en el disco.|Use o ícone do caixote do lixo para remover uma música. O ficheiro original permanece no disco.
+MIDI tracks|Ścieżki MIDI|MIDI-Spuren|Дорожки MIDI|MIDI 音轨|MIDI 音軌|Tracce MIDI|Pistas MIDI|Faixas MIDI
+All tracks|Wszystkie ścieżki|Alle Spuren|Все дорожки|所有音轨|所有音軌|Tutte le tracce|Todas las pistas|Todas as faixas
+Source key|Tonacja źródłowa|Ausgangstonart|Исходная тональность|原调|原調|Tonalità iniziale|Tonalidad original|Tonalidade original
+Unspecified|Nie podano|Nicht angegeben|Не указано|未指定|未指定|Non specificato|Sin especificar|Não especificado
+Save MIDI copy|Zapisz kopię MIDI|MIDI-Kopie speichern|Сохранить копию MIDI|保存 MIDI 副本|儲存 MIDI 副本|Salva copia MIDI|Guardar copia MIDI|Guardar cópia MIDI
+Convert|Konwertuj|Konvertieren|Преобразовать|转换|轉換|Converti|Convertir|Converter
+Drums keep their MIDI numbers. Conversion uses them as notes.|Perkusja zachowuje numery MIDI. Po konwersji zabrzmią jako nuty.|Schlagzeug behält die MIDI-Nummern. Sie werden als Noten konvertiert.|Номера MIDI ударных сохраняются и преобразуются в ноты.|鼓组保留 MIDI 编号，转换后作为音符播放。|鼓組保留 MIDI 編號，轉換後作為音符播放。|I numeri MIDI della batteria vengono convertiti in note senza trasposizione.|La percusión conserva los números MIDI y se convierte en notas.|A percussão mantém os números MIDI e é convertida em notas.
+Outside MIDI range|Poza zakresem MIDI|Außerhalb des MIDI-Bereichs|Вне диапазона MIDI|超出 MIDI 范围|超出 MIDI 範圍|Fuori dall’intervallo MIDI|Fuera del rango MIDI|Fora do intervalo MIDI
+Instrument unspecified|Nie podano instrumentu|Instrument unbekannt|Инструмент не указан|未指定乐器|未指定樂器|Strumento non specificato|Instrumento sin especificar|Instrumento não especificado
+Open MIDI|Otwórz MIDI|MIDI öffnen|Открыть MIDI|打开 MIDI|開啟 MIDI|Apri MIDI|Abrir MIDI|Abrir MIDI
+Drop MIDI files here|Upuść tutaj pliki MIDI|MIDI-Dateien hier ablegen|Перетащите MIDI сюда|拖入 MIDI 文件|拖入 MIDI 檔案|Trascina qui i file MIDI|Suelta archivos MIDI aquí|Solte arquivos MIDI aqui
+Full screen|Pełny ekran|Vollbild|Полный экран|全屏|全螢幕|Schermo intero|Pantalla completa|Tela cheia
+Sheet music|Nuty|Noten|Ноты|五线谱|五線譜|Spartito|Partitura|Partitura
+Progress|Postępy|Fortschritt|Прогресс|进度|進度|Progressi|Progreso|Progresso
+Accuracy|Poprawność|Genauigkeit|Точность|准确率|準確率|Precisione|Precisión|Precisão
+Attempts|Próby|Versuche|Попытки|次数|次數|Tentativi|Intentos|Tentativas
+Hand|Ręka|Hand|Рука|手|手|Mano|Mano|Mão
+Count in one measure|Odlicz jeden takt przed startem|Einen Takt vorzählen|Отсчёт одного такта|预备一小节|預備一小節|Conteggio di una battuta|Contar un compás|Contar um compasso
+Visible beats|Widoczne ćwierćnuty|Sichtbare Viertel|Видимые четверти|可见拍数|可見拍數|Battiti visibili|Pulsos visibles|Batidas visíveis
+Dark keys|Ciemna klawiatura|Dunkle Tasten|Тёмные клавиши|深色琴键|深色琴鍵|Tasti scuri|Teclas oscuras|Teclas escuras
+Speed increase per loop (up to 100%)|Przyspieszaj co pętlę (do 100%)|Tempo je Schleife erhöhen (bis 100%)|Ускорение цикла (до 100%)|每次循环加速（至100%）|每次循環加速（至100%）|Aumento per ciclo (fino al 100%)|Aumento por bucle (hasta 100%)|Aumento por ciclo (até 100%)
+Finish a practice session to see your progress.|Zakończ ćwiczenie, aby zobaczyć wyniki.|Beende eine Übung, um Ergebnisse zu sehen.|Завершите упражнение для просмотра результатов.|完成练习后查看进度。|完成練習後查看進度。|Completa una sessione per vedere i progressi.|Termina una práctica para ver el progreso.|Termine um exercício para ver o progresso.
+Progress could not be saved.|Nie udało się zapisać postępów.|Speichern fehlgeschlagen.|Ошибка сохранения.|保存失败。|儲存失敗。|Salvataggio non riuscito.|Error al guardar.|Erro ao salvar.
+Rhythm|Rytm|Rhythmus|Ритм|节奏|節奏|Ritmo|Ritmo|Ritmo
+Rhythm training|Trening rytmu|Rhythmustraining|Тренировка ритма|节奏训练|節奏訓練|Esercizio ritmico|Práctica de ritmo|Treino de ritmo
+On time|W rytmie|Im Takt|В ритме|准时|準時|A tempo|A tiempo|No tempo
+Early|Za wcześnie|Zu früh|Рано|偏早|偏早|In anticipo|Antes de tiempo|Adiantado
+Late|Za późno|Zu spät|Поздно|偏晚|偏晚|In ritardo|Con retraso|Atrasado
+Missed|Pominięte|Verpasst|Пропущено|漏弹|漏彈|Saltate|Omitidas|Omitidas
+Extra notes|Dodatkowe nuty|Zusätzliche Noten|Лишние ноты|多弹|多彈|Note extra|Notas extra|Notas extras
+Play after the count-in. The music keeps moving.|Zacznij grać po odliczeniu jednego taktu. Utwór nie zatrzyma się po błędzie.|Spiele nach dem Einzählen. Die Musik läuft weiter.|Играйте после отсчёта. Музыка не останавливается.|倒数后开始演奏，音乐不会停顿。|倒數後開始演奏，音樂不會停頓。|Suona dopo il conteggio. La musica prosegue.|Toca después de la cuenta. La música continúa.|Toque após a contagem. A música continua.
+You play|Twoja partia|Dein Part|Ваша партия|演奏声部|演奏聲部|La tua parte|Tu parte|Sua parte
+Both hands|Obie ręce|Beide Hände|Обе руки|双手|雙手|Entrambe le mani|Ambas manos|Ambas as mãos
+Accompany with the other hand|Odtwarzaj partię drugiej ręki|Andere Hand mitspielen|Проигрывать другую партию|播放另一只手的声部|播放另一隻手的聲部|Riproduci l’altra mano|Reproducir la otra mano|Reproduzir a outra mão
+Timing tolerance|Dopuszczalne odchylenie|Zeittoleranz|Допуск по времени|时间容差|時間容差|Tolleranza temporale|Tolerancia de tiempo|Tolerância de tempo
+Start training|Rozpocznij trening|Training starten|Начать тренировку|开始训练|開始訓練|Inizia esercizio|Empezar práctica|Iniciar treino
+Review difficult measures|Powtórz trudne takty|Schwierige Takte wiederholen|Повторить сложные такты|复习困难小节|複習困難小節|Ripeti le battute difficili|Repasar compases difíciles|Repetir compassos difíceis
+Repeat|Powtórz|Wiederholen|Повторить|重复|重複|Ripeti|Repetir|Repetir
+Next section|Następny fragment|Nächster Abschnitt|Следующий фрагмент|下一段|下一段|Sezione successiva|Siguiente sección|Próxima seção
+Learn|Nauka|Lernen|Обучение|学习|學習|Impara|Aprender|Aprender
+Scales|Gamy|Tonleitern|Гаммы|音阶|音階|Scale|Escalas|Escalas
+Chords|Akordy|Akkorde|Аккорды|和弦|和弦|Accordi|Acordes|Acordes
+Read notes|Czytanie nut|Noten lesen|Чтение нот|读谱|讀譜|Lettura|Leer notas|Ler notas
+Key signatures|Znaki przykluczowe|Vorzeichen|Ключевые знаки|调号|調號|Armature|Armaduras|Armaduras
+How to read music|Jak czytać nuty|Noten lesen lernen|Как читать ноты|如何读谱|如何讀譜|Come leggere le note|Cómo leer música|Como ler música
+Mode|Tryb|Tongeschlecht|Лад|调式|調式|Modo|Modo|Modo
+Key|Tonacja|Tonart|Тональность|调性|調性|Tonalità|Tonalidad|Tonalidade
+Clef|Klucz|Schlüssel|Ключ|谱号|譜號|Chiave|Clave|Clave
+Bass clef|Basowy|Bassschlüssel|Басовый|低音谱号|低音譜號|Basso|Fa|Fá
+Treble clef|Wiolinowy|Violinschlüssel|Скрипичный|高音谱号|高音譜號|Violino|Sol|Sol
+Relative key|Tonacja równoległa|Paralleltonart|Параллельная тональность|关系调|關係調|Tonalità relativa|Tonalidad relativa|Tonalidade relativa
+No accidentals|Bez znaków|Ohne Vorzeichen|Без знаков|无升降号|無升降號|Nessuna alterazione|Sin alteraciones|Sem alterações
+Natural minor|Moll naturalna|Natürlich Moll|Натуральный минор|自然小调|自然小調|minore naturale|Menor natural|Menor natural
+major|dur|Dur|мажор|大调|大調|maggiore|mayor|maior
+minor|moll|Moll|минор|小调|小調|minore|menor|menor
+Major|Dur|Dur|Мажор|大调|大調|Maggiore|Mayor|Maior
+Minor|Molowy|Moll|Минор|小调|小調|Minore|Menor|Menor
+Diminished|Zmniejszony|Vermindert|Уменьшённый|减三和弦|減三和弦|Diminuito|Disminuido|Diminuto
+Major seventh|Durowy z septymą wielką|Großer Durseptakkord|Большой мажорный септаккорд|大七和弦|大七和弦|Settima maggiore|Séptima mayor|Sétima maior
+Minor seventh|Molowy z septymą małą|Kleiner Mollseptakkord|Малый минорный септаккорд|小七和弦|小七和弦|Settima minore|Séptima menor|Sétima menor
+Dominant seventh|Durowy z septymą małą|Dominantseptakkord|Доминантсептаккорд|属七和弦|屬七和弦|Settima di dominante|Séptima de dominante|Sétima da dominante
+Half-diminished seventh|Półzmniejszony|Halbvermindert|Полууменьшённый|半减七和弦|半減七和弦|Semidiminuito|Semidisminuido|Meio diminuto
+Triads|Trójdźwięki|Dreiklänge|Трезвучия|三和弦|三和弦|Triadi|Tríadas|Tríades
+Seventh chords|Akordy septymowe|Septakkorde|Септаккорды|七和弦|七和弦|Accordi di settima|Acordes de séptima|Acordes de sétima
+Inversion|Przewrót|Umkehrung|Обращение|转位|轉位|Rivolto|Inversión|Inversão
+Root position|Postać zasadnicza|Grundstellung|Основной вид|原位|原位|Stato fondamentale|Estado fundamental|Estado fundamental
+First inversion|Pierwszy przewrót|Erste Umkehrung|Первое обращение|第一转位|第一轉位|Primo rivolto|Primera inversión|Primeira inversão
+Second inversion|Drugi przewrót|Zweite Umkehrung|Второе обращение|第二转位|第二轉位|Secondo rivolto|Segunda inversión|Segunda inversão
+Third inversion|Trzeci przewrót|Dritte Umkehrung|Третье обращение|第三转位|第三轉位|Terzo rivolto|Tercera inversión|Terceira inversão
+Listen|Posłuchaj|Anhören|Слушать|聆听|聆聽|Ascolta|Escuchar|Ouvir
+Arpeggio|Rozłóż akord|Arpeggio|Арпеджио|琶音|琶音|Arpeggio|Arpegio|Arpejo
+Show answer|Pokaż odpowiedź|Lösung zeigen|Показать ответ|显示答案|顯示答案|Mostra risposta|Ver respuesta|Mostrar resposta
+Next|Dalej|Weiter|Далее|下一题|下一題|Avanti|Siguiente|Seguinte
+Try higher|Spróbuj wyżej|Höher spielen|Сыграйте выше|再高一点|再高一點|Più alto|Más agudo|Mais agudo
+Try lower|Spróbuj niżej|Tiefer spielen|Сыграйте ниже|再低一点|再低一點|Più basso|Más grave|Mais grave
+First try|Za pierwszym razem|Erster Versuch|С первой попытки|首次正确|首次正確|Primo tentativo|Primer intento|Primeira tentativa
+Full screen in 16:9|Pełny ekran w proporcjach 16:9|Vollbild in 16:9|Полный экран 16:9|全屏比例 16:9|全螢幕比例 16:9|Schermo intero 16:9|Pantalla completa en 16:9|Tela cheia em 16:9
+Harmonic minor|Moll harmoniczna|Harmonisch Moll|Гармонический минор|和声小调|和聲小調|Minore armonica|Menor armónica|Menor harmônica
+Melodic minor|Moll melodyczna|Melodisch Moll|Мелодический минор|旋律小调|旋律小調|Minore melodica|Menor melódica|Menor melódica
+Ascending|W górę|Aufwärts|Вверх|上行|上行|Ascendente|Ascendente|Ascendente
+Descending|W dół|Abwärts|Вниз|下行|下行|Discendente|Descendente|Descendente
+Compare minor|Porównaj moll|Moll vergleichen|Сравнить минор|比较小调|比較小調|Confronta le minori|Comparar menores|Comparar menores
+Ear training|Kształcenie słuchu|Gehörbildung|Развитие слуха|听力训练|聽力訓練|Educazione dell’orecchio|Entrenamiento auditivo|Treino auditivo
+Up and down|W górę i w dół|Auf und ab|Вверх и вниз|上行与下行|上行與下行|Su e giù|Subir y bajar|Subir e descer
+Slowly|Wolno|Langsam|Медленно|慢速|慢速|Lentamente|Despacio|Devagar
+Augmented|Zwiększony|Übermäßig|Увеличенное|增三和弦|增三和弦|Aumentato|Aumentado|Aumentado
+Minor major seventh|Molowy z septymą wielką|Großer Mollseptakkord|Большой минорный септаккорд|小大七和弦|小大七和弦|Minore con settima maggiore|Menor con séptima mayor|Menor com sétima maior
+Augmented major seventh|Zwiększony z septymą wielką|Übermäßig mit großer Septime|Увеличенный с большой септимой|增大七和弦|增大七和弦|Aumentato con settima maggiore|Aumentado con séptima mayor|Aumentado com sétima maior
+Diminished seventh|Septymowy zmniejszony|Verminderter Septakkord|Уменьшённый септаккорд|减七和弦|減七和弦|Settima diminuita|Séptima disminuida|Sétima diminuta
+Reading course|Kurs czytania nut|Notenlesekurs|Чтение с листа|读谱课程|讀譜課程|Corso di lettura|Curso de lectura|Curso de leitura

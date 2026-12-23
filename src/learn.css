@@ -1,0 +1,106 @@
+#learn{color:#86e9db;border-color:#276457}
+dialog:has(#learnBody){width:min(980px,96vw);padding:17px 22px;max-height:94vh}
+#learnBody{display:grid;gap:12px;min-width:0}
+.lessonNav,.lessonRow,.lessonActions,.sigCard>div,.degrees{display:flex;align-items:center;gap:8px}
+.lessonNav,.lessonRow,.lessonActions{flex-wrap:wrap}
+.lessonRow{justify-content:space-between}
+.lessonRow label{display:flex;align-items:center;gap:4px;font-size:12px}
+.lessonRow select{margin:0;font-size:13px}
+.lessonMeta,.lessonInfo{font-size:14px;text-align:center;color:#c6d9ee}
+.lessonMeta{color:#81e7d8}
+.lessonActions{justify-content:center}
+#learnBody .lessonStaff{display:block;width:100%;height:auto;overflow:visible;color:#2d3e57;fill:#0a1a31}
+#learnBody .paper{display:flex;justify-content:center;background:#f1f6fc;border-radius:12px}
+#learnBody .paper svg{width:min(100%,780px)}
+#learnBody .musicGlyph{font:40px Bravura}
+#learnBody .pitchLabel{font:700 13px InterLocal,sans-serif}
+#learnBody svg .lit{fill:#067aca}
+.guide{border-top:1px solid var(--border);padding-top:10px}
+.guide summary{cursor:pointer;color:#89cfff;font-weight:700}
+.guide p{margin:8px 0}
+.guide small{color:#9eafca}
+.signatures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sigCard{background:#152438;border:1px solid #28415c;border-radius:10px;overflow:hidden}
+.sigCard>div{justify-content:space-evenly;gap:0}
+.sigCard>div:last-child{background:#f1f6fc}
+.sigCard b{padding-inline:6px}
+.sigCard button{font-size:13px;color:#99dfff;padding-inline:6px}
+.sigCard button:hover{background:#254368}
+#learnBody .sigCard svg{width:50%}
+.degrees{gap:5px}
+.degrees button{flex:1;flex-direction:column;gap:0;height:54px;padding:3px}
+.degrees small{color:#a7beda}
+.lessonKeys{height:clamp(84px,14vh,130px);position:relative;touch-action:manipulation}
+button.lessonKey{position:absolute;height:100%;top:0;background:linear-gradient(#cdd9e7,#fff);color:#28415c;align-items:flex-end;padding:0 0 7px;border-radius:0 0 5px 5px;border:1px solid #395168;box-shadow:inset 0 -4px 0 #91a1b7;font-size:13px}
+button.lessonKey.ebony{height:61%;z-index:1;background:linear-gradient(#050c15,#233043);color:white;box-shadow:inset 0 -5px 0 #010914}
+button.lessonKey.marked{background:linear-gradient(#5aa6fc,#96d6ff);color:#092343}
+button.lessonKey.ebony.marked{background:#1265b8;color:white}
+button.lessonKey:hover,button.lessonKey.lit{background:#4debd1;color:#041a22}
+@media(max-width:930px){.signatures{grid-template-columns:repeat(2,minmax(0,1fr))}.lessonRow{justify-content:flex-start}.lessonKey.ebony{font-size:11px}}
+@media(max-width:745px){header #learn{padding:0 8px}#learnBody .degrees{flex-wrap:wrap}.degrees button{min-width:56px}}
+@media(max-width:560px){.signatures{grid-template-columns:1fr}}
+
+.lessonSummary,.directions,.minorHeading,.minorControls{display:flex;align-items:center;justify-content:center;gap:8px}
+.lessonSummary{flex-wrap:wrap;gap:8px 20px}
+.directions button,.minorControls button{font-size:13px;height:32px}
+#learnBody .alteration{fill:#0057a9}
+.minorGrid{display:grid;gap:10px}
+.minorCard,.ear{padding:12px 16px;background:#101e31;border:1px solid #293e59;border-radius:12px}
+.minorHeading{justify-content:space-between;font-size:14px;gap:16px}
+.minorHeading span{color:#7ce6ce;font-size:13px}
+.compareNotes{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:9px 0}
+.compareNotes button{font-size:16px;gap:9px;background:#1a2e47;height:36px;padding:0}
+.compareNotes small{font-size:11px;color:#99b2ce}
+.compareNotes button.raised{background:#123e40;color:#8effdf;border-color:#1d746c}
+.compareNotes button:hover{border-color:var(--accent)}
+.minorControls{justify-content:flex-start}
+.minorControls button:last-child{margin-left:auto;color:#89cfff}
+.ear{display:grid;gap:18px;text-align:center;padding:24px}
+.ear>b{font-size:21px}
+.earResult{min-height:32px;display:grid;place-items:center;color:#82edd3;font-size:15px}
+.ear button.rightGuess,.ear button.wrongGuess{opacity:1}
+.ear button.rightGuess{color:#8effdf;border-color:#19bc96}
+.ear button.wrongGuess{color:#ffa5a1;border-color:#b15c66}
+#learnBody .degrees button{font-size:clamp(11px,1.3vw,14px)}
+#learnBody .lessonKey{font-size:clamp(10px,1.18vw,13px)}
+@media(max-width:850px){.lessonNav button{padding-inline:7px}.compareNotes button{gap:4px;font-size:13px}.minorCard{padding:9px}}
+@media(max-width:620px){.compareNotes small{display:none}.minorControls,.minorHeading{flex-wrap:wrap}.compareNotes{grid-template-columns:repeat(4,1fr)}}
+
+/* Reading course */
+#learnBody .lessonNav button{padding-inline:9px;font-size:13px}
+#lesson6{order:-1;border-color:#20797c;color:#8cebdd}
+#readingRoot{display:grid;min-width:0;gap:10px;font-size:14px}
+.courseHead{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.courseHead span,.courseMap summary{color:#8ed2ff;font-weight:600;white-space:nowrap}
+.courseIntro,#courseTip,#readStatus{color:#c6d9ee;line-height:1.55;text-align:center}
+.courseIntro{max-width:780px;justify-self:center}
+.courseCards,.courseMap>div{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#learnBody .courseCard{display:grid;grid-template-columns:32px 1fr auto;justify-content:start;padding:9px 12px;text-align:left;background:#121f32;border:1px solid #2a405a;height:auto;white-space:normal}
+.courseCard span{display:grid;place-items:center;height:32px;border-radius:50%;background:#21354e;color:#b9d1ef}
+.courseCard small,.courseMap small{color:#a1bbd9;font-weight:500}
+#learnBody .courseCard.suggested{background:#123356;border-color:#379fea}
+.courseCard.suggested small{color:#9edbff}
+.courseCard.suggested span{background:#56baff;color:#061a30}
+.courseCard.passed span{color:#94f9e3;background:#11524f}
+#learnBody .courseCard:hover,#learnBody .courseMap button:hover{border-color:#64ccff;background:#1a3b5f}
+.courseMap summary{cursor:pointer;padding:4px 0}
+.courseMap>div{grid-template-columns:repeat(auto-fit,minmax(152px,1fr));margin-top:8px}
+.courseMap button{justify-content:space-between;background:#16263a;font-size:13px}
+#courseMeter{width:100%;height:6px;border:0;border-radius:4px;overflow:hidden}
+#courseMeter::-webkit-progress-bar{background:#243a54}
+#courseMeter::-webkit-progress-value{background:#34cdbd}
+#readingStaff .readingNow{color:#0073df;fill:#0073df}
+#readingStaff .readingDone{color:#248b81;fill:#248b81}
+#readStatus.good{color:#7deed7}
+#readStatus.hint,#readingWarning{color:#ffd096}
+#readingWarning:empty{display:none}
+#learnBody .starterKey{color:#00519a;font-weight:700;font-size:clamp(9px,1vw,12px)}
+#learnBody .starterKey.ebony{color:#99dbff;writing-mode:vertical-rl;align-items:center;padding:0}
+#learnBody .starterKey:is(.marked,.lit,.wrongKey,:hover){color:#071e32}
+@media(max-width:850px){#learnBody .starterKey:not(.ebony){writing-mode:vertical-rl;align-items:center;justify-content:flex-end}}
+#learnBody .lessonKey.wrongKey{background:#ff958f;color:#391b21}
+.courseResult{text-align:center;background:#101e31;border:1px solid #2a405a;border-radius:12px;padding:24px}
+.courseResult b{display:block;color:#81eddb;font-size:46px;margin:12px 0}
+.courseResult p{margin:4px;color:#c6d9ee}
+@media(max-width:900px){.courseCards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:625px){.courseCards{grid-template-columns:1fr}.courseHead{flex-wrap:wrap}.courseCard span{height:26px}.lessonActions button{font-size:13px;padding-inline:7px}}

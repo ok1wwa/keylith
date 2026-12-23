@@ -1,0 +1,10 @@
+System.Exception: Check failed: el('title').textContent==='Test' && el('right').disabled
+   w Studio.<>c__DisplayClass25_0.<<SmokeTest>g__Check|0>d.MoveNext()
+--- Koniec śladu stosu z poprzedniej lokalizacji, w której wystąpił wyjątek ---
+   w System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   w System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   w Studio.<SmokeTest>d__25.MoveNext()
+--- Koniec śladu stosu z poprzedniej lokalizacji, w której wystąpił wyjątek ---
+   w System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   w System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   w Studio.<>c__DisplayClass31_0.<<OnShown>b__3>d.MoveNext()

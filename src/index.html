@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; connect-src 'self'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src blob:">
+<title>Keylith</title>
+<link rel="icon" href="data:image/png;base64,/*FAVICON*/">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+ <button id="panel" aria-controls="library" class="icon" title="Toggle library" data-i="sidebar"></button>
+ <div class="brand"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M3 17V23M10 11V29M17 3V37M24 9V31M31 14V26M38 17V23" stroke="#20aaff" stroke-width="4" stroke-linecap="round"/></svg><strong>Keylith</strong></div>
+ <small class="version">v1.4.0</small>
+ <div class="spacer"></div>
+ <button id="learn" class="outline" data-i="book">Learn</button>
+ <button id="import" class="outline" data-i="plus"> <span id="openLabel">Open MIDI</span></button>
+ <input id="file" type="file" hidden multiple>
+ <button id="export" class="outline" data-i="download">Export</button>
+ <button class="icon" id="settings" title="Settings" data-i="gear"></button>
+ <button class="icon" id="help" title="Help and shortcuts" data-i="help"></button>
+</header>
+<div id="workspace">
+ <aside id="library">
+  <div class="section"><h2>Library</h2><small id="count"></small><div class="spacer"></div><button class="icon" id="favorites" title="Favorites only" data-i="star"></button><button class="icon" id="collapse" data-i="collapse" title="Collapse library" aria-controls="library"></button></div>
+  <label class="search" data-i="search"><input id="search" type="search" placeholder="Search songs…" aria-label="Search songs"></label>
+  <div id="list"></div>
+  <div class="library-actions">
+  <button id="stats" data-i="stats">Progress</button>
+  <button id="midi" title="MIDI input"><i class="dot"></i><span id="port">MIDI</span></button>
+  </div>
+ </aside>
+ <main>
+  <div id="track">
+   <div id="cover"></div>
+   <div class="identity"><div><h1 id="title"></h1><button id="star" class="icon" title="Favorites" data-i="star"></button></div>
+   <div id="subtitle"><span id="author"></span><b>·</b><span id="bpm"></span><b>·</b><span id="meter"></span></div></div>
+   <div class="spacer"></div>
+   <button id="trainer" class="outline" data-i="pulse" title="Rhythm training (R)"><span>Rhythm</span></button>
+   <div class="tabs"><button class="active" id="roll" data-i="piano">Piano</button><button id="score">♫　<span>Sheet music</span></button></div>
+  </div>
+  <section id="stage">
+   <div class="tools">
+    <button id="left" class="part" aria-pressed="true"><i></i><span>Left hand</span></button>
+    <button id="right" class="part" aria-pressed="true"><i></i><span>Right hand</span></button>
+    <div class="spacer"></div>
+    <label class="check" id="showNames"><input type="checkbox" id="names" checked><span>Note names</span></label>
+    <select id="range" aria-label="Keyboard range"><option value="auto">Auto</option><option value="49">49 keys</option><option value="61">61 keys</option><option value="88" selected>88 keys</option></select>
+    <button id="screen" class="icon" data-i="expand" title="Full screen (F11)"></button>
+    <button id="full" class="icon" data-i="collapse" title="Focus mode (F2)"></button>
+   </div>
+   <div class="draw"><canvas id="scene" aria-label="Song visualization"></canvas>
+   <div id="feedback" hidden></div><div id="waitMsg" hidden></div><div id="warning" hidden></div></div>
+  </section>
+  <footer>
+    <div class="timeline"><time id="elapsed">0:00</time><canvas id="timeline" tabindex="0" role="slider" aria-label="Playback position" aria-valuemin="0"></canvas><time id="total"></time></div>
+    <div class="transport">
+     <div class="side">
+      <button id="practice" class="outline" data-i="practice" title="Wait for the correct notes">Practice</button>
+      <button id="metro" class="outline" data-i="metro" title="Metronome (M)"><span>Metronome</span></button>
+     </div>
+     <div class="controls">
+      <button class="icon" id="home" data-i="home" title="Go to start (Home)"></button>
+      <button class="icon" id="back" data-i="back" title="Previous measure (←)"></button>
+      <button id="play" data-i="play" title="Play or pause (Space)"></button>
+      <button class="icon" id="forward" data-i="forward" title="Next measure (→)"></button>
+      <button class="icon" id="end" data-i="end" title="Next song"></button>
+      <button id="loop" class="icon" data-i="loop" title="A–B loop"></button>
+     </div>
+     <div class="side last">
+      <button id="speed" class="outline" data-i="speed" title="Playback speed"><span id="speedVal">100%</span></button>
+      <i class="sep"></i>
+      <button id="speaker" class="icon" data-i="volume" title="Mute"></button>
+      <input id="volume" type="range" min="0" max="100" value="72" aria-label="Volume">
+     </div>
+    </div>
+  </footer>
+ </main>
+</div>
+<dialog id="dialog"><div class="section"><h2 id="heading"></h2><div class="spacer"></div><button id="close" class="icon" data-i="close" title="Close"></button></div><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="drop" hidden>Drop MIDI files here</div>
+<script>/*JS*/</script>
+</body></html>
