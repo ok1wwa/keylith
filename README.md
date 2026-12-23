@@ -1,96 +1,127 @@
 # Keylith 1.4.0
 
-Uruchom Keylith.exe z katalogu projektu albo z rozpakowanego archiwum 1.4 na Windows x64 z .NET Framework 4.8 i Microsoft Edge WebView2 Runtime. Program działa lokalnie. Plik Keylith.html można także otworzyć w Edge lub Chrome. Wersja przeglądarkowa korzysta z Web MIDI i ma osobną bibliotekę.
+Keylith runs locally. On Windows x64, install .NET Framework 4.8 and the Microsoft Edge WebView2 Runtime, then run `Keylith.exe` from the project folder or the extracted 1.4 archive. You can also open `Keylith.html` in Edge or Chrome. The browser version uses Web MIDI and keeps a separate library.
 
-Domyślny język to angielski. Aby przejść na polski, kliknij koło zębate, wybierz **Language → Polski → Apply**. Program zapamięta wybór. W angielskim interfejsie trening rytmu otwiera przycisk **Rhythm**, ćwiczenia krok po kroku **Practice**, a historię **Progress**.
+English is the default language. To switch to Polish, click the gear icon and choose **Language → Polski → Apply**. Keylith remembers your choice. In the English interface, use **Rhythm** for timing practice, **Practice** for step-by-step exercises, and **Progress** to review past attempts.
 
-## Learn → Reading course w wersji 1.4
+## Learn → Reading course in 1.4
 
-Na pierwszą lekcję wybierz **Major → C major → Treble clef**. W **Note names** wybierz **Polski · H**, jeśli chcesz widzieć polskie nazwy. Na planie kursu porównaj podpisane nuty z brzmieniem gamy pod przyciskiem **Listen**. Wybierz **First three notes**. Zacznij od środkowego C4 na pierwszej linii dodanej pod pięciolinią. D4 jest tuż nad tą linią, a E4 na dolnej linii pięciolinii. Na klawiaturze C leży tuż na lewo od grupy dwóch czarnych klawiszy.
+For your first lesson, choose **Major → C major → Treble clef**. If you prefer Polish note names, select **Polski · H** under **Note names**. On the course map, click **Listen** and follow the labeled notes as the scale plays.
 
-1. **First three notes** uczy pierwszych trzech dźwięków gamy. Widać ich nazwy na klawiszach oraz położenie nuty na pięciolinii.
-2. **The key signature** skupia się na znakach. W G-dur sprawdź, dlaczego na miejscu F trzeba zagrać Fis. W C-dur poćwiczysz pierwsze pięć stopni bez znaków.
-3. **One octave** miesza nuty z całej oktawy. W klasycznej moll melodycznej pojawiają się też obie wersje VI i VII stopnia. Czytaj znak przy nucie razem ze znakami przy kluczu.
-4. **Intervals** pokazuje pary nut. Śledź kierunek i odległość od sekundy do kwinty. Jeden krok na pięciolinii to przejście między sąsiednią linią i polem. Liczba półtonów zależy od tonacji oraz znaków.
-5. **One measure** łączy nuty w cztery krótkie melodie po jednym takcie.
-6. **Sight-reading** daje trzy dwutaktowe fragmenty. Spróbuj patrzeć na kolejną nutę, zanim zagrasz bieżącą.
+Choose **First three notes**. Start with middle C (C4) on the first ledger line below the staff. D4 sits just above that line, and E4 sits on the bottom line of the staff. On the keyboard, look for C immediately to the left of a group of two black keys.
 
-Zagraj niebieską nutę na ekranie lub przez MIDI. Po pomyłce popraw tę samą nutę. **Hint** wyjaśnia położenie i pisownię, **Show answer** dodatkowo odtwarza dźwięk i wskazuje klawisz. Każda nuta daje jeden punkt przy poprawnym pierwszym odczycie bez pomocy. Błąd albo podpowiedź nie pozwalają zdobyć tego punktu, ale kolejne próby przy tej samej nucie nie obniżają wyniku. Zaliczenie wymaga co najmniej 80%. Etapy pozostają dostępne w dowolnej kolejności.
+1. **First three notes** introduces the first three notes of the scale. You can see their names on the keys and each note’s position on the staff.
+2. **The key signature** shows how sharps and flats affect the notes you play. In G major, see why you play F♯ where you see an F. In C major, practice the first five scale degrees without sharps or flats.
+3. **One octave** mixes notes from across the octave. In classical melodic minor, you’ll also see both forms of the sixth and seventh degrees. Read each accidental together with the key signature.
+4. **Intervals** presents pairs of notes. Follow the direction and distance from a second to a fifth. One step on the staff takes you from a line to an adjacent space or vice versa. The number of semitones depends on the key and any accidentals.
+5. **One measure** combines notes into four short melodies, each one measure long.
+6. **Sight-reading** gives you three two-measure passages. Try looking ahead to the next note before playing the current one.
 
-**Review mistakes** wraca do nut wymagających uwagi. Po pojedynczym błędzie dwa poprawne odczyty bez pomocy usuwają nutę z powtórek. Częste pomyłki wymagają więcej powtórek. Wybierz **Course map**, żeby zmienić etap. **Resume** przywraca pozycję w ćwiczeniu. Postępy są przechowywane lokalnie, osobno dla 15 zapisów przykluczowych, dur i trzech odmian moll oraz dwóch kluczy. Zmiana języka lub sposobu nazywania nut zachowuje wyniki. Rozwiń **Your progress in other keys**, żeby porównać tonacje i wybrać kolejną. Po C-dur proponuję G-dur i F-dur.
+Play the blue note on the on-screen keyboard or via MIDI. If you make a mistake, try the same note again. **Hint** explains the note’s position and spelling. **Show answer** also plays the note and highlights the key.
 
-Kurs sprawdza poprawność wysokości i oktawy w Twoim tempie. W dwóch ostatnich etapach ćwiczysz ćwierćnuty w metrum 4/4. Po ukończeniu etapu możesz odsłuchać materiał i przez **Add to library** zapisać go jako ćwiczenie w tempie 60 BPM. Do oceny rytmu użyj w odtwarzaczu **Rhythm**.
+You earn one point for each note you play correctly on the first try without help. A mistake or a hint costs you that point, but further attempts on the same note carry no additional penalty. You need at least 80% to pass. You can play the stages in any order.
 
-## Nauka od podstaw
+**Review mistakes** brings back notes that need more practice. After a single mistake, two correct readings without help remove the note from review. Frequent mistakes require more repetitions. Choose **Course map** to switch stages or **Resume** to pick up where you left off.
 
-Otwórz **Learn → Scales**. Wybierz **Major**, **C major** i **Treble clef**. Naciśnij **Listen**, a potem wskaż te same klawisze od C4 do C5. Sekcja **How to read music** tłumaczy położenie nut na pięciolinii i znaczenie znaków. Objaśnienia są dostępne po angielsku i polsku.
+Keylith saves progress locally for each combination of 15 key signatures, four scale types (major and three forms of minor), and two clefs. Changing the language or note names preserves your scores. Expand **Your progress in other keys** to compare keys and choose your next one. After C major, try G major and F major.
 
-- **Read notes** pokazuje kolejno osiem nut wybranej gamy. Graj na ekranie lub podłącz instrument przyciskiem MIDI przed wejściem do Learn. Liczy się także właściwa oktawa. Wynik pokazuje trafienia przy pierwszej próbie. Pokaż odpowiedź ujawnia klawisz bez przyznania punktu.
-- **Key signatures** pokazuje po lewej klucz wiolinowy, po prawej basowy. Znaki odnoszą się do wszystkich oktaw. Każdy z 15 zapisów od siedmiu bemoli do siedmiu krzyżyków łączy tonację durową z równoległą molową. Niektóre zapisy brzmią identycznie na pianinie, np. Fis-dur i Ges-dur. Wybierz nazwę, żeby przejść do gamy.
-- **Chords** oferuje trójdźwięki i akordy septymowe na każdym z siedmiu stopni gamy oraz ich przewroty. Listen odtwarza składniki razem, Arpeggio kolejno. W moll naturalnej piąty akord jest molowy. W praktyce często podwyższa się VII stopień, więc w a-moll spotkasz także E lub E7 z Gis. To nie jest pełna lista akordów stosowanych w utworach.
-- **Note names** w Learn wybiera nazwy angielskie, polskie lub solmizację stałą. Polskie H odpowiada angielskiemu B, polskie B odpowiada B♭. Symbole akordów i odtwarzacz stosują zapis angielski. Środkowe C ma od wersji 1.2 etykietę C4 (MIDI 60), wcześniej było opisane jako C5. Wysokości słyszalnych dźwięków nie zmieniły się.
-- **Add to library** dodaje gamę w górę i w dół lub wybrany akord rozłożony, a następnie zagrany równocześnie. Tempo startowe to 60 BPM. Klucz wiolinowy przypisuje ćwiczenie prawej ręce, basowy lewej. To propozycja ćwiczenia, sam klucz nie wyznacza ręki. Podczas importu plików MIDI program wykorzystuje pierwsze oznaczenie tonacji. Podgląd nie odtwarza późniejszych zmian znaków przykluczowych ani oryginalnej pisowni każdej nuty.
+The course checks pitch and octave at your own pace. The last two stages use quarter notes in 4/4 time. After completing a stage, you can listen to the material and choose **Add to library** to save it as a 60 BPM exercise. To check your timing, use **Rhythm** in the player.
 
-## Nowości w Learn 1.3
+## Learning the basics
 
-**Compare minor / Porównaj moll** pozwala prześledzić trzy odmiany moll w jednej tonacji. Zacznij od A minor (a-moll). Klikaj pojedyncze dźwięki albo odsłuchaj gamę w obie strony. Porównaj przejścia Em → Am i E → Am. W drugim przejściu zmienia się jeden składnik pierwszego akordu, G przechodzi w Gis. Posłuchaj, jak blisko Gis leży od A.
+Open **Learn → Scales**. Select **Major**, **C major**, and **Treble clef**. Click **Listen**, then play the same keys from C4 to C5. **How to read music** explains staff positions and accidentals in English and Polish.
 
-| Odmiana w Learn | VI i VII w a-moll w górę | VII i VI w dół | Trójdźwięk V stopnia |
+- **Read notes** presents the eight notes of the selected scale one at a time. Play on screen or connect an instrument using the **MIDI** button before opening **Learn**. The octave matters. Your score counts correct first attempts. **Show answer** reveals the key without awarding a point.
+- **Key signatures** shows the treble clef on the left and the bass clef on the right. The sharps and flats apply in every octave. Each of the 15 signatures, from seven flats to seven sharps, pairs a major key with its relative minor. Some keys, such as F♯ major and G♭ major, sound identical on the piano. Select a key name to open its scale.
+- **Chords** offers triads, seventh chords, and their inversions on all seven scale degrees. **Listen** plays the notes together. **Arpeggio** plays them in sequence. In natural minor, the triad on the fifth degree is minor. Musicians often raise the seventh degree, so in A minor you’ll also encounter E major or E7 with G♯. The list covers only some of the chords you’ll find in music.
+- **Note names** lets you choose English names, Polish names, or fixed-do solfège in **Learn**. Polish H corresponds to English B, and Polish B corresponds to B♭. Chord symbols and the player use English names. Since version 1.2, Keylith labels middle C as C4 (MIDI 60). Earlier versions labeled it C5. The pitches sound the same as before.
+- **Add to library** saves a scale going up and down or a chord played first as an arpeggio and then all at once. Exercises start at 60 BPM. Keylith assigns treble-clef exercises to the right hand and bass-clef exercises to the left. These are practice suggestions. Either hand can play in either clef.
+
+When importing MIDI files, Keylith uses the first key signature. The preview omits later key signature changes and may spell individual notes differently from the original score.
+
+## What’s new in Learn 1.3
+
+**Compare minor** lets you explore three forms of minor in the same key. Start with A minor. Click individual notes or listen to the scale in both directions. Compare Em → Am with E → Am. Only one note in the first chord changes, from G to G♯. Listen for how close G♯ sounds to A.
+
+| Mode in Learn | Ascending 6th and 7th in A minor | Descending 7th and 6th | Triad on the 5th degree |
 | --- | --- | --- | --- |
 | Natural minor | F, G | G, F | Em |
-| Harmonic minor | F, Gis | Gis, F | E |
-| Melodic minor | Fis, Gis | G, F | E w górę, Em w dół |
+| Harmonic minor | F, G♯ | G♯, F | E |
+| Melodic minor | F♯, G♯ | G, F | E ascending, Em descending |
 
-W **Scales** i **Chords** wybierz odmianę w polu **Mode**. W gamie melodycznej przełącznik **Ascending / Descending** zmienia też materiał dźwiękowy w akordach i quizie czytania nut. Używamy klasycznego wzoru ćwiczenia, w którym gama melodyczna w dół odpowiada naturalnej. Nie jest to reguła dla każdej melodii molowej ani jazzowy wariant melodycznej. W Learn akordy powstają przez wybór co drugiego stopnia z wybranego zbioru. Rzeczywiste utwory często łączą dźwięki z kilku odmian. W porównaniu odmian przyciski akordów odnoszą się do gamy wstępującej.
+In **Scales** and **Chords**, choose a form of minor under **Mode**. For melodic minor, **Ascending / Descending** also changes the notes used in chords and the note-reading quiz. Keylith follows the classical exercise pattern, where descending melodic minor matches natural minor. Jazz melodic minor follows a different convention, and individual melodies can vary.
 
-Znaki przy kluczu pozostają takie same. Niebieskie znaki przy nutach pokazują zmiany. Podwyższenie nuty z bemolem może wymagać kasownika, a podwyższenie nuty z krzyżykiem wymaga podwójnego krzyżyka. Na pięciolinii ma on kształt krzyżyka podobnego do litery x, w podpisach używamy ♯♯. Przy zapisie ćwiczenia do biblioteki gama zawsze obejmuje drogę w górę i w dół. Zapisany akord zachowuje wybrany przewrót i składniki. Po eksporcie do MIDI i ponownym imporcie wysokości pozostają zachowane, lecz sam plik MIDI nie rozróżnia nazw enharmonicznych.
+**Learn** builds chords by taking every other note of the selected scale. Pieces often combine notes from several forms of minor. In **Compare minor**, the chord buttons use the ascending scale.
 
-**Ear training / Kształcenie słuchu** to pięć pytań o brzmienie gamy wstępującej. Posłuchaj w zwykłym lub wolnym tempie. Możesz porównać nagranie z moll naturalną w tej samej tonacji. Po odpowiedzi sprawdź wynik oraz różnice na VI i VII stopniu. Wynik dotyczy bieżącej serii i nie trafia do historii ćwiczeń utworów.
+The key signature stays the same. Blue accidentals mark changes to individual notes. Raising a flat note may require a natural sign. Raising a sharp note requires a double sharp, shown as an x-shaped symbol on the staff and as ♯♯ in labels.
 
-## Pierwsze ćwiczenie
+Scales saved to the library always include both directions. Saved chords retain the selected inversion and notes. Exporting to MIDI and importing again preserves pitches, but MIDI cannot distinguish enharmonic spellings such as F♯ and G♭.
 
-1. W bibliotece wybierz Gamę C-dur. Kliknij Ćwiczenia.
-2. Graj myszą, klawiaturą komputera albo pianinem USB. Przycisk MIDI w lewym dolnym rogu pozwala wybrać urządzenie. Jeśli podłączysz je później, otwórz listę ponownie.
-3. Białe klawisze to A S D F G H J K, czarne to W E T Y U. Z i X zmieniają oktawę. Program oznacza środkowe C jako C4 (MIDI 60).
-4. Keylith czeka na wszystkie dźwięki akordu. Można je zagrać po kolei. Esc kończy próbę. Postępy pokazują ostatnie 50 prób dla bieżącego utworu. Poprawność to udział trafień we wszystkich naciśnięciach. Ocena nie uwzględnia rytmu ani siły uderzenia.
+**Ear training** gives you five questions about the sound of ascending scales. Listen at normal or slow speed and compare the example with natural minor in the same key. After answering, check your result and the differences on the sixth and seventh degrees. The score applies only to the current set of questions and stays separate from your song practice history.
 
-## Trening rytmu i gra z akompaniamentem
+## Your first exercise
 
-1. Wybierz np. Nocną przejażdżkę, zwolnij do 60% i kliknij Rytm (R). Na początek wybierz takty 1–2, prawą rękę, akompaniament lewej i ±160 ms. Trening proponuje zakres aktywnej pętli albo cztery takty od bieżącego miejsca.
-2. Po odliczeniu jednego taktu graj zgodnie z ruchem nut. Keylith wyświetla Twoją partię i odtwarza drugą, jeśli włączysz akompaniament. Twoje klawisze zabrzmią dopiero po naciśnięciu. Metronom można przełączać klawiszem M. R, Esc lub pauza kończą próbę.
-3. Na ekranie widać odchylenie w milisekundach. Minus oznacza wyprzedzenie, plus oznacza spóźnienie. Gdy opanujesz fragment, wybierz ±100 lub ±60 ms. Sprzętowe opóźnienie wejścia i dźwięku może wpływać na wynik.
-4. Po każdym fragmencie możesz powtórzyć całość, przejść do następnego fragmentu albo wybrać jeden z pięciu taktów z największą liczbą błędów. Po ćwiczeniu w trybie oczekiwania znajdziesz te same skróty w Postępach. Kliknięcie taktu wznawia odpowiedni tryb i partię.
-5. Wynik rytmiczny to odsetek nut trafionych w wybranym przedziale, z uwzględnieniem pominiętych i dodatkowych dźwięków. Każde naciśnięcie pasuje do najwyżej jednej nuty tej samej wysokości. Przy dużym przesunięciu (ponad 240 ms lub 256 ms dla najłagodniejszego progu) dźwięk może zostać policzony jako dodatkowy, a właściwa nuta jako pominięta. Liczy się moment naciśnięcia, bez oceny długości i dynamiki. Historia rozdziela wyniki obu trybów. Poprzednie próby z wersji 1.0 nie zawierają szczegółów o taktach.
+1. Select **C Major Scale** in the library and click **Practice**.
+2. Play with your mouse, computer keyboard, or USB piano. Use the **MIDI** button in the lower-left corner to select a device. If you connect it later, reopen the list.
+3. Use **A S D F G H J K** for the white keys and **W E T Y U** for the black keys. Press **Z** or **X** to change octaves. Keylith labels middle C as C4 (MIDI 60).
+4. Keylith waits for every note in a chord. You can play them one at a time. Press **Esc** to end the attempt. **Progress** shows your last 50 attempts for the current song. Accuracy is the percentage of all key presses that were correct. Timing and velocity do not affect this score.
 
-## Własny utwór
+## Rhythm training and accompaniment
 
-Wybierz Otwórz MIDI albo przeciągnij plik do okna. Możesz zaznaczyć do 12 plików MID lub MIDI typu 0 lub 1 z podziałem PPQ, maksymalnie 16 MB i 60 000 nut na plik. Przykład znajdziesz w Examples.
+1. Select **Midnight Drive**, slow playback to 60%, and click **Rhythm** or press **R**. Start with measures 1–2, the right-hand part, left-hand accompaniment, and a timing window of ±160 ms. By default, Keylith suggests the active loop or four measures starting at the current position.
+2. After a one-measure count-in, play along with the moving notes. Keylith displays your part and plays the other part if you enable accompaniment. Your notes sound only when you press the keys. Press **M** to toggle the metronome. Press **R** or **Esc**, or pause playback, to end the attempt.
+3. The display shows your timing in milliseconds. Negative values mean you played early, positive values mean you played late. Once you’re comfortable with the passage, try ±100 or ±60 ms. Input and audio latency can affect your score.
+4. After each passage, you can repeat it, move to the next passage, or choose one of the five measures with the most mistakes. After a step-by-step **Practice** session, the same shortcuts appear in **Progress**. Click a measure to resume with the same mode and part.
+5. Your rhythm score reflects the percentage of notes played within the selected window and accounts for missed and extra notes. Each key press can match at most one note of the same pitch. If you’re off by more than 240 ms (256 ms for the widest window), Keylith may count the key press as extra and the expected note as missed. Only the time of the key press matters. Duration and velocity do not affect the score.
 
-Odsłuchaj ścieżki przez Solo. Wybierz, które chcesz dodać, i przypisz ręce. Auto przy dwóch partiach melodycznych przydziela niższą średnią wysokość lewej ręce. W pozostałych przypadkach dzieli nuty przy środkowym C. Kanał perkusyjny jest domyślnie odznaczony. Wszystkie wybrane nuty zabrzmią na pianinie.
+Keylith tracks **Rhythm** and **Practice** scores separately. Attempts from version 1.0 have no measure-by-measure details.
 
-Zapisz kopię MIDI zachowuje strukturę pliku z wybranymi nutami i transpozycją. Dodaj do biblioteki zapisuje wersję do ćwiczeń. Eksportuj zapisuje aktywne ręce z aktualnym tempem i transpozycją w MIDI albo WAV. Zachowaj oryginały. Biblioteka korzysta z ograniczonej pamięci lokalnej i jest niezależna od poprzedniego programu.
+## Importing your own music
 
-## Odtwarzanie
+Click **Open MIDI** or drag a file into the window. You can select up to 12 `.mid` or `.midi` files at once. Keylith supports MIDI formats 0 and 1 with pulses per quarter note (PPQ) timing. Each file can contain up to 60,000 notes and must be 16 MB or smaller. You’ll find a sample in `Examples`.
 
-- F11 włącza lub wyłącza pełny ekran. Domyślnie obszar programu ma proporcje 16:9. Na monitorze 2560 × 1080 jest to 1920 × 1080. Aby zająć pełną szerokość monitora, wyłącz Settings → Full screen in 16:9 i wybierz Apply. Klawiatura i tory nut wypełniają szerokość panelu. Zwiń bibliotekę, aby uzyskać dodatkowe miejsce. Esc wraca do okna. F2 osobno ukrywa nagłówek i bibliotekę.
-- Spacja odtwarza lub wstrzymuje. Strzałki zmieniają takt. Home wraca na początek utworu lub pętli. M włącza metronom.
-- Kliknięcie nazwy ręki wyłącza lub włącza jej partię. W zakładce Nuty widać uproszczony zapis na dwóch pięcioliniach. Długości są przybliżone, bez pełnego zapisu pauz, wiązań i głosów. Program używa pierwszego metrum i obsługuje zmiany tempa.
-- W ustawieniach wybierzesz odliczanie jednego taktu przed odtwarzaniem, kolory rąk, jasną lub ciemną klawiaturę, liczbę widocznych ćwierćnut, język i transpozycję.
-- Aby ćwiczyć coraz szybciej, ustaw np. 60%, kliknij ikonę pętli, wskaż pierwszy i ostatni takt oraz +5%. Przy odtwarzaniu prędkość wzrośnie po każdej pętli o 5 punktów procentowych aż do 100%. W trybie oczekiwania na nuty zakończenie fragmentu zapisuje wynik próby.
+Use **Solo** to preview tracks. Choose which tracks to include and assign them to hands. With two melodic parts, **Auto** assigns the part with the lower average pitch to the left hand. Otherwise, it splits the notes at middle C. The percussion channel is deselected by default. All selected notes play with a piano sound.
 
-## Materiały do nauki
+- **Save MIDI copy** preserves the file structure and applies your note selection and transposition.
+- **Add to library** saves a practice version.
+- **Export** saves the active hand parts as MIDI or WAV using the current tempo and transposition.
 
-- [Open Music Theory – dźwięki i oktawy](https://open-musictheory.github.io/docs/fundamentals/pitches/)
-- [Open Music Theory – gamy](https://open-musictheory.github.io/docs/fundamentals/scales/)
-- [Open Music Theory – znaki przykluczowe](https://open-musictheory.github.io/docs/fundamentals/key-signatures/)
-- [Open Music Theory – trójdźwięki i akordy septymowe](https://open-musictheory.github.io/docs/fundamentals/triads/)
-- [University of Puget Sound – akordy w moll](https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html)
-- [ZPE – bemol, krzyżyk i kasownik](https://zpe.gov.pl/a/elementy-muzyki---tajemnicze-znaki---bemol-krzyzyk-kasownik/DLDN4kpnn)
+Keep your original files. The library has limited local storage and is separate from the previous application’s library.
 
-## Budowanie i testy
+## Playback
 
-W folderze Keylith uruchom w PowerShell 7 z Node.js 24 polecenie `./build.ps1`. Skrypt korzysta z Roslyn i lokalnych bibliotek WebView2 z folderu lib. Licencję fontu Inter zawiera src/OFL.txt.
+- Press **F11** to toggle full screen. By default, Keylith uses a 16:9 display area. On a 2560 × 1080 monitor, that’s 1920 × 1080. To use the full width, turn off **Settings → Full screen in 16:9** and click **Apply**. The keyboard and note lanes fill the panel width. Collapse the library for more space. **Esc** returns to windowed mode. **F2** toggles the header and library independently of full-screen mode.
+- Press **Space** to play or pause. Use the arrow keys to move between measures. **Home** returns to the start of the song or loop. **M** toggles the metronome.
+- Click a hand’s name to toggle its part. The **Sheet music** tab shows simplified notation on two staves. Note durations are approximate, and the score omits some rests, ties, and voice details. Keylith uses the first time signature and follows tempo changes.
+- In **Settings**, you can enable a one-measure count-in before playback, change hand colors, choose a light or dark keyboard, set the number of visible quarter notes, change the language, and transpose the music.
+- To build speed gradually, start at 60%, click the loop icon, select the first and last measures, and choose **+5%**. Playback speeds up by five percentage points after each loop until it reaches 100%. In **Practice**, Keylith saves your score when you finish the passage.
 
-Do notacji służy font Bravura firmy Steinberg na licencji SIL OFL 1.1, dołączonej w Bravura-LICENSE.txt.
+## Learning resources
 
-Testy to `node tests/reading.cjs`, `node tests/minor.cjs`, `node tests/theory.cjs`, `node tests/rhythm.cjs`, `node tests/midi.cjs`, `node tests/audio.cjs`, `node tests/piano-size.cjs` i `./Keylith.exe --smoke-test`. Ostatni test korzysta z oddzielnego profilu, symuluje dane MIDI i kończy się kodem 0 przy powodzeniu.
+- [Open Music Theory – Pitches and octaves](https://open-musictheory.github.io/docs/fundamentals/pitches/)
+- [Open Music Theory – Scales](https://open-musictheory.github.io/docs/fundamentals/scales/)
+- [Open Music Theory – Key signatures](https://open-musictheory.github.io/docs/fundamentals/key-signatures/)
+- [Open Music Theory – Triads and seventh chords](https://open-musictheory.github.io/docs/fundamentals/triads/)
+- [University of Puget Sound – Chords in minor keys](https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html)
+- [ZPE – Flats, sharps, and naturals (in Polish)](https://zpe.gov.pl/a/elementy-muzyki---tajemnicze-znaki---bemol-krzyzyk-kasownik/DLDN4kpnn)
+
+## Build and test
+
+With Node.js 24 installed, open PowerShell 7 in the Keylith folder and run `./build.ps1`. The script uses Roslyn and the local WebView2 libraries in `lib`.
+
+The Inter font license is in `src/OFL.txt`. Keylith uses Steinberg’s Bravura font for music notation under the SIL Open Font License 1.1, included in `Bravura-LICENSE.txt`.
+
+Run the tests from the same folder.
+
+```powershell
+node tests/reading.cjs
+node tests/minor.cjs
+node tests/theory.cjs
+node tests/rhythm.cjs
+node tests/midi.cjs
+node tests/audio.cjs
+node tests/piano-size.cjs
+./Keylith.exe --smoke-test
+```
+
+The smoke test uses a separate profile, simulates MIDI input, and exits with code 0 on success.
