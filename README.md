@@ -1,5 +1,18 @@
 # Keylith 1.4.0
 
+Keylith is a piano practice app for Windows and the web. It helps you learn to read sheet music, find notes on the keyboard, and play in time. You can start with the on-screen piano or your computer keyboard, or connect a MIDI keyboard to practice on your own instrument.
+
+## What you can do with Keylith
+
+- **Learn to read music.** The guided course starts with three notes around middle C and builds up to short sight-reading exercises. Review the notes you miss and track your progress across keys and clefs.
+- **Explore scales and chords.** Hear how chord inversions sound, compare the three forms of minor, and test your ear by identifying scales.
+- **Practice a song one hand at a time.** Choose a built-in piece or import a MIDI file. Follow the moving notes or simplified sheet music and let Keylith play the other hand’s part.
+- **Work on accuracy and timing.** In **Practice**, Keylith waits for you to play the right notes. In **Rhythm**, it shows how early or late you played each note. **Progress** helps you find the measures that need the most work.
+
+For example, if you keep stumbling over the same two measures, loop them at 60% speed and practice the right hand with left-hand accompaniment. Once the notes feel comfortable, switch to **Rhythm** to check your timing. You can also set playback to speed up by five percentage points on each repeat until you reach full tempo.
+
+## Getting started
+
 Keylith runs locally. On Windows x64, install .NET Framework 4.8 and the Microsoft Edge WebView2 Runtime, then run `Keylith.exe` from the project folder or the extracted 1.4 archive. You can also open `Keylith.html` in Edge or Chrome. The browser version uses Web MIDI and keeps a separate library.
 
 English is the default language. To switch to Polish, click the gear icon and choose **Language → Polski → Apply**. Keylith remembers your choice. In the English interface, use **Rhythm** for timing practice, **Practice** for step-by-step exercises, and **Progress** to review past attempts.
